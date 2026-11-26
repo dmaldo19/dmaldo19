@@ -1,7 +1,7 @@
-<h1><p align="center">Hi there 👋, I'm Diego Maldonado, a CS student</h1></p>
+<h1><p align="center">Hi there 👋, I'm Diego Maldonado, DevOps Engineer</h1></p>
 <p align="center">I'm passionate about CS and Software-Development.<br/>I am experienced in DevOps and Cloud Computing Technologies.<br></p><br/>
 <p align="center">
-  I'm currently working as a Software Engineer @ Oracle<br />
+  I'm currently working as a DevOps Engineer @ Oracle<br />
   Part of the Identity (AuthN & AuthZ) team within Oracle Cloud Infrastructure, focused on Dev Cloud Security and Identity.
 </p>
 
